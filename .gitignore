@@ -10,6 +10,7 @@ build/
 # Project-specific
 data_cache/
 *.sqlite3
+results/
 
 # Virtual environment
 .venv/

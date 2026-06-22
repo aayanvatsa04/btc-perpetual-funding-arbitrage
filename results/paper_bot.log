@@ -1,6 +1,0 @@
-2026-06-22 22:08:07,232  INFO      ============================================================
-2026-06-22 22:08:07,233  INFO        Funding Rate Arb Bot starting [LIVE MODE]
-2026-06-22 22:08:07,233  INFO        Symbol: BTCUSDT  |  Notional: $1000 per leg
-2026-06-22 22:08:07,233  INFO      ============================================================
-2026-06-22 22:08:07,233  INFO      Next funding interval at 2026-06-22 16:05 UTC  (sleeping 116.9 minutes)
-2026-06-22 22:08:25,753  INFO      Bot stopped by user.
