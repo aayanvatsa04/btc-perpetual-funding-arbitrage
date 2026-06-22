@@ -76,8 +76,8 @@ funding_arb/
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/funding_arb_poc
-cd funding_arb_poc
+git clone https://github.com/aayanvatsa04/btc-perpetual-funding-arbitrage
+cd btc-perpetual-funding-arbitrage
 python3.10 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
