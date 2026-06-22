@@ -1,0 +1,1 @@
+"""Data layer: HTTP client, fetchers, cache, and the unified data service."""
